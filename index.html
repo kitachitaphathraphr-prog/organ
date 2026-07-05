@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weeraphut Mairam | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="glow-ring">
+                <div class="glow-dot"></div>
+            </div>
+            <h1 class="loader-text">WEERAPHUT</h1>
+            <p class="loader-sub">Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Background Grid & Canvas Elements -->
+    <div class="tech-bg">
+        <div class="bg-grid"></div>
+        <div class="bg-glow bg-glow-1"></div>
+        <div class="bg-glow bg-glow-2"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-w">W</span><span class="logo-m">M</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-info" data-aos="fade-right" data-aos-duration="1000">
+                    <span class="badge"><i class="fa-solid fa-code"></i> Student Developer</span>
+                    <h1 class="hero-title">นายวีรภัทร ไมรัมย์</h1>
+                    <h2 class="hero-subtitle">Weeraphut Mairam</h2>
+                    <p class="hero-id"><i class="fa-solid fa-id-card"></i> Student ID: 68182110266-9</p>
+                    <p class="hero-desc">นักศึกษาผู้มีความมุ่งมั่นและสนใจในด้านวิทยาศาสตร์ เทคโนโลยี และการพัฒนาซอฟต์แวร์</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                        <a href="#" class="btn btn-secondary" id="download-portfolio"><i class="fa-solid fa-download"></i> Download Portfolio</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="profile-card">
+                        <div class="profile-img-container">
+                            <img src="img/profile.jpg" alt="Weeraphut Mairam" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        </div>
+                        <div class="profile-decor">
+                            <div class="decor-circle circle-1"></div>
+                            <div class="decor-circle circle-2"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down" aria-label="Scroll Down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow"></span>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="sub-title">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-card" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="about-greeting">ยินดีต้อนรับสู่ Portfolio ของผม</h3>
+                        <p class="about-paragraph">
+                            สวัสดีครับ ผมชื่อ <strong>นายวีรภัทร ไมรัมย์ (Weeraphut Mairam)</strong> ปัจจุบันเป็นนักศึกษาที่มีความสนใจอย่างแรงกล้าในเรื่องวิทยาศาสตร์และเทคโนโลยี ผมมุ่งมั่นที่จะพัฒนาตนเองอยู่เสมอ ขยันเรียนรู้สิ่งใหม่ๆ และมีความรับผิดชอบต่อหน้าที่ที่ได้รับมอบหมาย
+                        </p>
+                        <p class="about-paragraph">
+                            ผมเชื่อว่าเทคโนโลยีและการวิเคราะห์ทางวิทยาศาสตร์สามารถสร้างทางออกให้กับปัญหาที่ท้าทายในปัจจุบันได้ และมีความพร้อมที่จะนำทักษะและการเรียนรู้เหล่านี้ไปประยุกต์ใช้เพื่อสร้างสรรค์ผลงานที่เป็นประโยชน์
+                        </p>
+                    </div>
+
+                    <div class="about-features">
+                        <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="feature-icon"><i class="fa-solid fa-atom"></i></div>
+                            <h4 class="feature-title">Science & Tech</h4>
+                            <p class="feature-desc">สนใจในการทดลอง วิเคราะห์ และการพัฒนาเทคโนโลยีสมัยใหม่</p>
+                        </div>
+                        <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="feature-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <h4 class="feature-title">Self-Development</h4>
+                            <p class="feature-desc">มุ่งมั่นในการเรียนรู้อย่างต่อเนื่อง พัฒนาทักษะใหม่ๆ อยู่เสมอ</p>
+                        </div>
+                        <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+                            <div class="feature-icon"><i class="fa-solid fa-users-gear"></i></div>
+                            <h4 class="feature-title">Responsibility</h4>
+                            <p class="feature-desc">ทำงานอย่างมีความรับผิดชอบ ขยัน ทำงานร่วมกับผู้อื่นได้เป็นอย่างดี</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="sub-title">My Journey</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2565 - 2568</div>
+                        <div class="timeline-content">
+                            <span class="timeline-badge">มัธยมศึกษาตอนปลาย</span>
+                            <h3 class="timeline-title">แผนการเรียน วิทยาศาสตร์-คณิตศาสตร์</h3>
+                            <h4 class="timeline-school">โรงเรียนโบว์มอนท์ร่วมพัฒนา</h4>
+                            <p class="timeline-gpa">เกรดเฉลี่ยสะสม: <strong>3.73</strong></p>
+                            <p class="timeline-desc">มุ่งเน้นการศึกษาในกลุ่มวิชาชีววิทยา เคมี ฟิสิกส์ และคณิตศาสตร์ประยุกต์ พัฒนาทักษะกระบวนการคิดวิเคราะห์เชิงตรรกะและการสืบเสาะหาความรู้ทางวิทยาศาสตร์</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2562 - 2565</div>
+                        <div class="timeline-content">
+                            <span class="timeline-badge">มัธยมศึกษาตอนต้น</span>
+                            <h3 class="timeline-title">โรงเรียนโบว์มอนท์ร่วมพัฒนา</h3>
+                            <p class="timeline-gpa">เกรดเฉลี่ยสะสม: <strong>3.70</strong></p>
+                            <div class="timeline-achievements">
+                                <h5 class="achieve-sub"><i class="fa-solid fa-trophy text-emerald"></i> ผลงานระหว่างเรียน:</h5>
+                                <ul>
+                                    <li>เข้าร่วมการแข่งขัน Science Show ได้รับเหรียญรางวัล อันดับที่ 13</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="sub-title">Honors & Awards</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievement Card 1 -->
+                    <div class="achievement-card" data-aos="fade-up">
+                        <div class="card-glow"></div>
+                        <div class="achieve-badge"><i class="fa-solid fa-award"></i> Medal Winner</div>
+                        <div class="achieve-icon-wrapper">
+                            <i class="fa-solid fa-vial-circle-check"></i>
+                        </div>
+                        <h3 class="achieve-title">การแข่งขัน Science Show</h3>
+                        <p class="achieve-sub">งานมหกรรมวิทยาศาสตร์และเทคโนโลยี</p>
+                        <div class="achieve-details">
+                            <span class="detail-tag"><i class="fa-solid fa-medal"></i> ได้รับเหรียญรางวัล</span>
+                            <span class="detail-tag"><i class="fa-solid fa-ranking-star"></i> อันดับที่ 13</span>
+                        </div>
+                        <p class="achieve-desc">ได้ออกแบบและทำการสาธิตการทดลองวิทยาศาสตร์แนวสนุกสนานและสร้างสรรค์ ฝึกฝนกระบวนการแก้ปัญหาเฉพาะหน้า การพูดในที่สาธารณะ และการสื่อสารแนวคิดทางวิทยาศาสตร์ให้เข้าใจง่าย</p>
+                    </div>
+
+                    <!-- Achievement Card 2 (Highlighting skills applied) -->
+                    <div class="achievement-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-glow"></div>
+                        <div class="achieve-badge"><i class="fa-solid fa-flask"></i> Science Activities</div>
+                        <div class="achieve-icon-wrapper">
+                            <i class="fa-solid fa-microscope"></i>
+                        </div>
+                        <h3 class="achieve-title">โครงงานวิทยาศาสตร์และนวัตกรรม</h3>
+                        <p class="achieve-sub">วิทยาศาสตร์-คณิตศาสตร์</p>
+                        <div class="achieve-details">
+                            <span class="detail-tag"><i class="fa-solid fa-compass"></i> การสำรวจ</span>
+                            <span class="detail-tag"><i class="fa-solid fa-diagram-project"></i> โครงงานทดลอง</span>
+                        </div>
+                        <p class="achieve-desc">เข้าร่วมโครงงานวิทยาศาสตร์ที่ประยุกต์ใช้ความรู้ด้านคณิตศาสตร์และวิทยาศาสตร์เพื่อพัฒนาสิ่งประดิษฐ์ต้นแบบ โดยส่งเสริมทักษะความรู้เชิงปฏิบัติการและการสังเกตอย่างเป็นระบบ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="sub-title">My Works & Artworks</span>
+                    <h2 class="section-title">Gallery / Portfolio</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="gallery-grid" data-aos="fade-up">
+                    <!-- Image Cards art1 to art15 -->
+                    <div class="gallery-item" data-index="1">
+                        <img src="img/art1.jpg" alt="Artwork 1" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 1</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="2">
+                        <img src="img/art2.jpg" alt="Artwork 2" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 2</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="3">
+                        <img src="img/art3.jpg" alt="Artwork 3" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 3</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="4">
+                        <img src="img/art4.jpg" alt="Artwork 4" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 4</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="5">
+                        <img src="img/art5.jpg" alt="Artwork 5" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 5</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="6">
+                        <img src="img/art6.jpg" alt="Artwork 6" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 6</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="7">
+                        <img src="img/art7.jpg" alt="Artwork 7" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 7</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="8">
+                        <img src="img/art8.jpg" alt="Artwork 8" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 8</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="9">
+                        <img src="img/art9.jpg" alt="Artwork 9" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 9</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="10">
+                        <img src="img/art10.jpg" alt="Artwork 10" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 10</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="11">
+                        <img src="img/art11.jpg" alt="Artwork 11" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 11</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="12">
+                        <img src="img/art12.jpg" alt="Artwork 12" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 12</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="13">
+                        <img src="img/art13.jpg" alt="Artwork 13" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 13</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="14">
+                        <img src="img/art14.jpg" alt="Artwork 14" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 14</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-index="15">
+                        <img src="img/art15.jpg" alt="Artwork 15" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="overlay-info">
+                                <h3>Artwork 15</h3>
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="sub-title">What I Can Do</span>
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Progress Bar Side -->
+                    <div class="skills-progress-wrapper" data-aos="fade-right">
+                        <h3 class="skills-sub-title">Core Competencies</h3>
+                        
+                        <!-- Skill 1 -->
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span class="skill-name">Scientific Thinking</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 0%;" data-percent="85%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 2 -->
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span class="skill-name">Problem Solving</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 0%;" data-percent="90%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 3 -->
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span class="skill-name">Teamwork</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 0%;" data-percent="88%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 4 -->
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span class="skill-name">Communication</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 0%;" data-percent="80%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 5 -->
+                        <div class="skill-bar-container">
+                            <div class="skill-info">
+                                <span class="skill-name">Creativity</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 0%;" data-percent="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Cards Side -->
+                    <div class="skills-cards-wrapper" data-aos="fade-left">
+                        <h3 class="skills-sub-title">Soft Skills & Focus</h3>
+                        <div class="skill-cards-grid">
+                            
+                            <div class="skill-card-item">
+                                <div class="skill-card-icon"><i class="fa-solid fa-brain"></i></div>
+                                <h4>Scientific Thinking</h4>
+                                <p>คิดอย่างเป็นระบบ ใช้หลักเหตุและผลตามกระบวนการวิทยาศาสตร์</p>
+                            </div>
+
+                            <div class="skill-card-item">
+                                <div class="skill-card-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                                <h4>Problem Solving</h4>
+                                <p>วิเคราะห์ปัญหาที่ซับซ้อน หาแนวทางแก้ไขที่มีประสิทธิภาพ</p>
+                            </div>
+
+                            <div class="skill-card-item">
+                                <div class="skill-card-icon"><i class="fa-solid fa-users"></i></div>
+                                <h4>Teamwork</h4>
+                                <p>ร่วมมือกับผู้อื่นได้อย่างลงตัว เปิดรับฟังและสนับสนุนเพื่อนร่วมทีม</p>
+                            </div>
+
+                            <div class="skill-card-item">
+                                <div class="skill-card-icon"><i class="fa-solid fa-comments"></i></div>
+                                <h4>Communication</h4>
+                                <p>ถ่ายทอดความคิดและไอเดียต่างๆ ให้ผู้อื่นเข้าใจง่าย ชัดเจน</p>
+                            </div>
+                            
+                            <div class="skill-card-item">
+                                <div class="skill-card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                <h4>Creativity</h4>
+                                <p>ริเริ่มแนวทางใหม่ๆ สร้างงานที่น่าสนใจและสร้างสรรค์</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="sub-title">Get In Touch</span>
+                    <h2 class="section-title">Contact Section</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info details -->
+                    <div class="contact-info-panel" data-aos="fade-right">
+                        <h3>พูดคุยหรือติดต่อสอบถาม</h3>
+                        <p class="contact-panel-desc">หากคุณสนใจร่วมงาน หรือมีข้อสงสัยใดๆ สามารถติดต่อผมได้ผ่านช่องทางด้านล่างนี้เลยครับ ยินดีที่จะพูดคุยกับทุกคนครับ</p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-card">
+                                <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-detail-text">
+                                    <span>EMAIL ME</span>
+                                    <a href="mailto:weeraputmiram@gmail.com">weeraputmiram@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-card">
+                                <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-detail-text">
+                                    <span>CALL ME</span>
+                                    <a href="tel:0838903793">083-890-3793</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Call to action buttons -->
+                    <div class="contact-buttons-panel" data-aos="fade-left">
+                        <div class="glass-form-container">
+                            <h4 class="form-title"><i class="fa-solid fa-bolt"></i> Quick Actions</h4>
+                            <p class="form-desc">คลิกปุ่มด้านล่างเพื่อดำเนินการส่งอีเมล หรือโทรหาผมทันที</p>
+                            <div class="action-buttons-stack">
+                                <a href="mailto:weeraputmiram@gmail.com" class="contact-action-btn email-btn">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    <span>ส่งอีเมลหาผม (Email Me)</span>
+                                </a>
+                                <a href="tel:0838903793" class="contact-action-btn phone-btn">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                    <span>โทรติดต่อผม (Call Me)</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <span class="logo-w">W</span><span class="logo-m">M</span>
+            </div>
+            <p class="thank-you-msg">Thank you for visiting my portfolio</p>
+            <div class="footer-divider"></div>
+            <p class="copyright">&copy; 2026 Weeraphut Mairam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <button class="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content-wrapper">
+            <img class="lightbox-image" id="lightbox-img" src="" alt="Lightbox image">
+            <div class="lightbox-caption" id="lightbox-caption">Artwork</div>
+        </div>
+        <button class="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
